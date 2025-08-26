@@ -1,0 +1,26 @@
+#SQL Queries
+
+SELECT * 
+	FROM sales
+	WHERE coin = 'USD' 
+# this would pull all records (*) FROM the sales table WHERE coin type is equal to USD
+
+SELECT *
+	FROM sales 
+	WHERE amount >= 100 AND country = 'United States'
+# this would pull all records from the sales table WHERE the amount is greater than or equal to 100 and country is US
+	# both condtions must be bet with the AND keyword
+	# can also use OR keyword if you want either condition met 
+
+SELECT *
+	FROM people
+	WHERE NOT gender = 'male' 
+# this would pull all records from the people table where the gender is NOT male 
+
+SELECT * FROM friends_of_pickles
+	ORDER BY height_cm DESC
+# this would pull all records from friends_of_pickles and ORDER BY height in centimenters, in descending order 
+# removing the DESC at the end would put them in ascending order, which is by default
+
+
+
